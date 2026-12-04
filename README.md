@@ -8,9 +8,7 @@ I believe AI should become a team member that amplifies human thinking. That mea
 
 #### 🏔️ Side projects
 
-In my free time I contribute to [levifinland.fi](https://levifinland.fi), a hobby project in Levi, Finnish Lapland, including the site and tools for our family-owned rental cabins.
-
-This is where I put my thinking into practice: building with AI as a teammate, starting from what the customer needs.
+In my free time I contribute to projects, for example [levifinland.fi](https://levifinland.fi), a hobby project in Levi, Finnish Lapland, with the site and tools for our family-owned rental cabins.
 
 **Interests:** AI-native services · transformation · service lifecycle management · product & portfolio thinking · customer outcomes
 
